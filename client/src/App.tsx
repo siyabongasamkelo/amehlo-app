@@ -15,6 +15,10 @@ import { StudentPortal } from "./features/student/pages/StudentPortal";
 import { useStudent } from "./features/student/context/StudentContext";
 // import { StudentRemoteJoin } from "./features/student/pages/StudentRemoteJoin";
 import { StudentQrCheckIn } from "./features/student/pages/StudentQrCheckIn";
+// Add this import at the top of App.tsx
+import { HomePage } from "./features/home/HomePage";
+// Top of App.tsx
+import { ContactPage } from "./features/home/components/ContactPage";
 
 export default function App() {
   const { dbUser, isLoadingProfile } = useApp();
@@ -41,7 +45,8 @@ export default function App() {
 
   // Single source of truth for each role's home destination
   const getHomeRoute = () => {
-    if (!dbUser) return "/register";
+    // if (!dbUser) return "/register";
+    if (!dbUser) return "/";
 
     const params = new URLSearchParams(window.location.search);
     const savedQrRedirect = sessionStorage.getItem("amehlo_qr_redirect");
@@ -65,6 +70,15 @@ export default function App() {
   return (
     <BrowserRouter>
       <Routes>
+        {/* PUBLIC MARKETING WEBSITE ROUTES */}
+        <Route path="/" element={<HomePage />} />
+        <Route path="/contact" element={<ContactPage />} />
+        {/* FALLBACK CATCH-ALL REDIRECT */}
+        <Route
+          path="*"
+          element={<Navigate to={dbUser ? getHomeRoute() : "/"} replace />}
+        />
+
         {/* PUBLIC & QR STUDENT ENTRY ROUTES */}
         <Route
           path="/student/join-online"
