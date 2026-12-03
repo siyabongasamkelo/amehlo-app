@@ -92,16 +92,19 @@ export const HomeNavbar: React.FC = () => {
           {/* Mobile Hamburger Menu */}
           <div className="md:hidden">
             <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
-              <SheetTrigger asChild>
-                <Button
-                  variant="ghost"
-                  size="icon"
-                  aria-label="Open menu"
-                  className="text-zinc-950 hover:bg-orange-50 rounded-full"
-                >
-                  <Menu className="h-5 w-5" />
-                </Button>
+              <SheetTrigger
+                render={
+                  <Button
+                    variant="ghost"
+                    size="icon"
+                    aria-label="Open menu"
+                    className="text-zinc-950 hover:bg-orange-50 rounded-full"
+                  />
+                }
+              >
+                <Menu className="h-5 w-5" />
               </SheetTrigger>
+
               <SheetContent side="right" className="w-[280px] bg-white">
                 <SheetHeader className="text-left border-b border-zinc-100 pb-4">
                   <SheetTitle className="text-lg font-extrabold tracking-tight text-zinc-950">

@@ -63,7 +63,7 @@ export const FaqSection: React.FC = () => {
         </div>
 
         {/* Shadcn Accordion */}
-        <Accordion type="single" collapsible className="w-full space-y-3">
+        <Accordion className="w-full space-y-3">
           {FAQS.map((faq, index) => (
             <AccordionItem
               key={faq.question}
