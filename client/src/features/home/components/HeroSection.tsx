@@ -42,11 +42,12 @@ export const HeroSection: React.FC = () => {
             </p>
 
             {/* Dual Pill CTA Buttons (Orange Primary + Emerald Tinted Secondary) */}
-            <div className="mt-9 flex flex-wrap items-center gap-4">
+            {/* Dual Pill CTA Buttons */}
+            <div className="mt-9 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4 w-full sm:w-auto">
               <Button
                 type="button"
                 onClick={() => navigate("/contact")}
-                className="rounded-full bg-orange-500 text-white hover:bg-orange-600 px-7 h-12 text-sm sm:text-base font-semibold shadow-md shadow-orange-500/20 transition-all cursor-pointer"
+                className="w-full sm:w-auto justify-center rounded-full bg-orange-500 text-white hover:bg-orange-600 px-7 h-12 text-sm sm:text-base font-semibold shadow-md shadow-orange-500/20 transition-all cursor-pointer"
               >
                 <span>Book a demo</span>
                 <ArrowRight className="ml-2 h-4 w-4" />
@@ -56,7 +57,7 @@ export const HeroSection: React.FC = () => {
                 type="button"
                 variant="outline"
                 onClick={handleScrollToHowItWorks}
-                className="rounded-full border-emerald-200 bg-emerald-50/60 text-emerald-900 hover:bg-emerald-100 hover:text-emerald-950 px-7 h-12 text-sm sm:text-base font-semibold transition-all cursor-pointer"
+                className="w-full sm:w-auto justify-center rounded-full border-emerald-200 bg-emerald-50/60 text-emerald-900 hover:bg-emerald-100 hover:text-emerald-950 px-7 h-12 text-sm sm:text-base font-semibold transition-all cursor-pointer"
               >
                 <span>See how it works</span>
                 <ArrowRight className="ml-2 h-4 w-4 text-emerald-600" />

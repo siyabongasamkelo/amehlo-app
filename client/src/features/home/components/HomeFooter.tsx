@@ -42,11 +42,11 @@ export const HomeFooter: React.FC = () => {
               </p>
             </div>
 
-            <div className="flex flex-wrap items-center gap-4 shrink-0">
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4 w-full lg:w-auto shrink-0">
               <Button
                 type="button"
                 onClick={() => navigate("/contact")}
-                className="rounded-full bg-orange-500 text-white hover:bg-orange-600 px-7 h-12 text-sm sm:text-base font-semibold shadow-lg shadow-orange-500/25 transition-all cursor-pointer"
+                className="w-full sm:w-auto justify-center rounded-full bg-orange-500 text-white hover:bg-orange-600 px-7 h-12 text-sm sm:text-base font-semibold shadow-lg shadow-orange-500/25 transition-all cursor-pointer"
               >
                 <span>Book a demo</span>
                 <ArrowRight className="ml-2 h-4 w-4" />
@@ -56,7 +56,7 @@ export const HomeFooter: React.FC = () => {
                 type="button"
                 variant="outline"
                 onClick={() => navigate("/login")}
-                className="rounded-full border-zinc-700 bg-transparent text-white hover:bg-zinc-900 hover:text-white px-7 h-12 text-sm sm:text-base font-semibold transition-all cursor-pointer"
+                className="w-full sm:w-auto justify-center rounded-full border-zinc-700 bg-transparent text-white hover:bg-zinc-900 hover:text-white px-7 h-12 text-sm sm:text-base font-semibold transition-all cursor-pointer"
               >
                 <span>Terminal Login</span>
                 <ArrowUpRight className="ml-1.5 h-4 w-4 text-emerald-400" />

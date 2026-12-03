@@ -249,7 +249,7 @@ export const OwnerBenefitsSection: React.FC = () => {
             <Button
               type="button"
               onClick={() => navigate("/contact")}
-              className="rounded-full bg-orange-500 text-white hover:bg-orange-600 px-6 h-11 text-sm font-semibold shadow-sm shadow-orange-500/20 self-start md:self-auto cursor-pointer"
+              className="w-full sm:w-auto justify-center rounded-full bg-orange-500 text-white hover:bg-orange-600 px-6 h-11 text-sm font-semibold shadow-sm shadow-orange-500/20 cursor-pointer"
             >
               <span>See live owner cockpit</span>
               <ArrowRight className="ml-2 h-4 w-4" />
